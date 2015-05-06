@@ -12,3 +12,4 @@
 
 * [DataInputStream](https://docs.oracle.com/javase/7/docs/api/java/io/DataInputStream.html)
 * [Activity extend(Youtube)](https://www.youtube.com/watch?v=ViwazAAR-vE)
+* [DataInputStream Code Example](http://stackoverflow.com/questions/15421476/outputstream-to-dataoutputstream-for-bluetooth-communication)
