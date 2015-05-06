@@ -1,6 +1,14 @@
-Welcome to the BluetoothSerialPortProfileTerminal wiki!
+# Welcome to the BluetoothSerialPortProfileTerminal wiki!
 
-Project started on May. 
-First edition finished on Fri. May 2nd.
-Revision finished on Tue. May 5th.
-Debug finished on Tue. May 5th.
+
+1. Project Process
+
+* Project started on May. 
+* First edition finished on Fri. May 2nd.
+* Revision finished on Tue. May 5th.
+* Debug finished on Tue. May 5th.
+
+2. Links for future use
+
+* [DataInputStream](https://docs.oracle.com/javase/7/docs/api/java/io/DataInputStream.html)
+* [Activity extend(Youtube)](https://www.youtube.com/watch?v=ViwazAAR-vE)
